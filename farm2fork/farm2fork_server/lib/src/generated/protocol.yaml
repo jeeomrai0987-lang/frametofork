@@ -1,0 +1,19 @@
+auth:
+  - login:
+  - me:
+dashboard:
+  - summary:
+device:
+  - list:
+  - create:
+ingest:
+  - submitReading:
+ledger:
+  - list:
+  - verify:
+reading:
+  - list:
+seed:
+  - initializeDemo:
+greeting:
+  - hello:

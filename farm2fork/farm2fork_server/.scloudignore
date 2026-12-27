@@ -1,0 +1,3 @@
+# Explicitly include the pre-built Flutter web dashboard in Serverpod Cloud uploads.
+!web/app/
+!web/app/**

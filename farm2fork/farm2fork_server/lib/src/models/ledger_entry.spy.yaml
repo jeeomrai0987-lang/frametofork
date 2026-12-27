@@ -1,0 +1,20 @@
+### Append-only SHA-256 hash-chained ledger entry.
+class: LedgerEntry
+table: ledger_entries
+fields:
+  sequence: int
+  recordId: int
+  deviceId: String
+  recordedAt: DateTime
+  payloadHash: String
+  previousHash: String
+  hash: String
+  algorithm: String
+  createdAt: DateTime
+indexes:
+  ledger_entries_sequence_idx:
+    fields: sequence
+    unique: true
+  ledger_entries_hash_idx:
+    fields: hash
+    unique: true

@@ -1,0 +1,18 @@
+### Environmental sensor reading recorded by an IoT node.
+class: Reading
+table: readings
+fields:
+  deviceId: String
+  temperature: double
+  humidity: double
+  ethylene: double
+  latitude: double?
+  longitude: double?
+  recordedAt: DateTime
+  receivedAt: DateTime
+  alert: bool
+  encryptedPayload: String?, scope=serverOnly
+  ledgerHash: String?
+indexes:
+  readings_device_recorded_idx:
+    fields: deviceId, recordedAt

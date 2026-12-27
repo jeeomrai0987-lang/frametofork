@@ -1,0 +1,5 @@
+### Structured API error sent to clients.
+exception: ApiException
+fields:
+  message: String
+  statusCode: int

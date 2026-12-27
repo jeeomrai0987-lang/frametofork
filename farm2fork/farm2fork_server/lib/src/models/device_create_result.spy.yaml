@@ -1,0 +1,5 @@
+### Response returned when registering a new IoT device (includes plaintext API key once).
+class: DeviceCreateResult
+fields:
+  device: Device
+  apiKey: String

@@ -1,0 +1,5 @@
+### Response returned after successful authentication.
+class: AuthResponse
+fields:
+  token: String
+  user: UserDto

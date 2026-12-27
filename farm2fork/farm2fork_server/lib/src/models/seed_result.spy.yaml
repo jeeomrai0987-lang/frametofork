@@ -1,0 +1,9 @@
+### Result of seeding initial demo data.
+class: SeedResult
+fields:
+  seeded: bool
+  message: String
+  adminEmail: String
+  deviceId: String?
+  apiKey: String?
+  readingsCreated: int

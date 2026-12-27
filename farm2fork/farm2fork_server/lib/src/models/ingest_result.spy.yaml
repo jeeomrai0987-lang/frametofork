@@ -1,0 +1,6 @@
+### Response returned when a reading is ingested and anchored to the ledger.
+class: IngestResult
+fields:
+  message: String
+  readingId: int
+  ledgerHash: String

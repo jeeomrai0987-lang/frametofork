@@ -1,0 +1,8 @@
+### Integrity verification summary for the SHA-256 hash-chain ledger.
+class: LedgerVerification
+fields:
+  valid: bool
+  checked: int
+  total: int
+  brokenAt: int?
+  latestHash: String?

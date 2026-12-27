@@ -1,0 +1,7 @@
+### Public representation of a user account.
+class: UserDto
+fields:
+  id: int?
+  name: String
+  email: String
+  role: String

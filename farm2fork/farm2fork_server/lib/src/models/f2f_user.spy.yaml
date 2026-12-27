@@ -1,0 +1,13 @@
+### User account for Farm2Fork dashboard authentication.
+class: F2fUser
+table: f2f_users
+fields:
+  name: String
+  email: String
+  passwordHash: String?, scope=serverOnly
+  role: String
+  createdAt: DateTime
+indexes:
+  f2f_users_email_idx:
+    fields: email
+    unique: true

@@ -1,0 +1,10 @@
+### Aggregated metrics and latest snapshot for the dashboard.
+class: DashboardSummary
+fields:
+  totalDevices: int
+  onlineDevices: int
+  totalReadings: int
+  alerts: int
+  ledgerCount: int
+  latest: Reading?
+  devices: List<Device>

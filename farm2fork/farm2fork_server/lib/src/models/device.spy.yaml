@@ -1,0 +1,16 @@
+### Registered IoT sensor node.
+class: Device
+table: devices
+fields:
+  deviceId: String
+  name: String
+  location: String
+  apiKeyHash: String?, scope=serverOnly
+  status: String
+  lastSeen: DateTime?
+  battery: int
+  createdAt: DateTime
+indexes:
+  devices_device_id_idx:
+    fields: deviceId
+    unique: true

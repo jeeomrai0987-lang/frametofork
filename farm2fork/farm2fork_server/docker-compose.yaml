@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: farm2fork
+      POSTGRES_PASSWORD: "RJfI1D7klY5hxv74y2GTro6-lzIiFh7l"
+    volumes:
+      - farm2fork_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: farm2fork_test
+      POSTGRES_PASSWORD: "qu67zGZRjaEGD1BjCLZ2dMr8Q-Uo7Mib"
+    volumes:
+      - farm2fork_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  farm2fork_data:
+  farm2fork_test_data:
